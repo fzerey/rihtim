@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "typescript": "^7.0.2",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "pnpm": {
     "overrides": {
