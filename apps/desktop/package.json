@@ -16,9 +16,9 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "electron": "^45.2.3",
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }

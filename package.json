@@ -22,8 +22,8 @@
     "test:e2e:desktop": "pnpm --filter @rihtim/e2e test:desktop"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "tsx": "^4.23.15"
+    "typescript": "^7.1.2",
+    "tsx": "^4.23.16"
   },
   "pnpm": {
     "overrides": {
